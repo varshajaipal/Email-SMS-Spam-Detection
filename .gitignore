@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model & data files
+*.pkl
+*.joblib
+*.csv
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
