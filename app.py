@@ -59,3 +59,4 @@ if st.button("Predict"):
 
 #run command in email-spam-detection folder
 #--> python -m streamlit run app.py
+#cd "C:\Users\varsh\OneDrive\Desktop\ML Project\email-spam-detection"
